@@ -1,0 +1,103 @@
+{
+  "base_version": "0.2.2",
+  "version": "0.2.3",
+  "base_version_doi": "10.5281/zenodo.25691347",
+  "base_archive_sha256": "e222bcd34253adc7c69c0664bbb8c21b4f39d7e1c0b5a8c2d5249e78551bb84d",
+  "concept_doi": "10.5281/zenodo.23972211",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted, non-blind AI comparison of the listed glyphs with the same witness. No human or expert verification.",
+  "position_convention": "Unicode codepoints in the complete marked JSON unit, including punctuation. Zero-based, end excluded. Boxes are approximate [left, top, right, bottom] on the cited image at its recorded size.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 8,
+      "unit": "f008-R-u003",
+      "start": 18,
+      "end": 19,
+      "before": "留",
+      "after": "畱",
+      "decision": "採用",
+      "reason": "「停」下字頂端有通長橫筆，下面左右分作兩半，呈丣形，下接田。與次圖 f009-R-u003「遺」後字相合。",
+      "source_image_sha256": "f2805d32bf96b6131b817875191679d1318ae2aa2566c08afabce248f93ab632",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/1304a95c-a475-4321-b322-12ea07170846/full/3000,/0/default.jpg",
+      "image_size": [
+        3000,
+        2250
+      ],
+      "bbox_xyxy": [
+        2307,
+        1320,
+        2408,
+        1481
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        2297,
+        286,
+        2413,
+        1829
+      ]
+    },
+    {
+      "id": "C002",
+      "frame": 8,
+      "unit": "f008-L-u004",
+      "start": 24,
+      "end": 25,
+      "before": "為",
+      "after": "爲",
+      "decision": "採用，保留疑標",
+      "reason": "「勾土」下的欄末字，頂部一斜筆向左延展，左右分筆，中間有短直筆，與爪形字頭相合。依字形錄「爲」，前方是否另有點號仍待核。",
+      "source_image_sha256": "f2805d32bf96b6131b817875191679d1318ae2aa2566c08afabce248f93ab632",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/1304a95c-a475-4321-b322-12ea07170846/full/3000,/0/default.jpg",
+      "image_size": [
+        3000,
+        2250
+      ],
+      "bbox_xyxy": [
+        965,
+        1690,
+        1068,
+        1829
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        960,
+        286,
+        1076,
+        1829
+      ],
+      "open_uncertainty_id": "review-tcmp-f008-L-013"
+    },
+    {
+      "id": "C003",
+      "frame": 9,
+      "unit": "f009-R-u003",
+      "start": 12,
+      "end": 13,
+      "before": "留",
+      "after": "畱",
+      "decision": "採用",
+      "reason": "「遺」與「有」間字頂端一長橫覆蓋左右兩半，下有田，與前圖 f008-R-u003「停」後的畱字相合。",
+      "source_image_sha256": "c9611ab846e76561a424c59c7516a81e2a91f754987464c20d33da6cd9404303",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/af19854d-0661-46ed-ba1b-db248ce7660d/full/3000,/0/default.jpg",
+      "image_size": [
+        3000,
+        2250
+      ],
+      "bbox_xyxy": [
+        2283,
+        950,
+        2383,
+        1124
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        2272,
+        316,
+        2389,
+        1859
+      ]
+    }
+  ]
+}
