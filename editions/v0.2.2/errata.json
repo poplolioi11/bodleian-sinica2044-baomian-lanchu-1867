@@ -1,0 +1,31 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.24157194",
+  "base_archive_sha256": "4249466e3fb732f4a0d40d6c06285dc9b7b8b2044f0e2ad0b820194812e5ed77",
+  "concept_doi": "10.5281/zenodo.23972211",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted non-blind AI image review of listed positions. No human or expert verification.",
+  "position_convention": "Zero-based Unicode codepoint spans in the complete marked JSON unit. End excluded. Bounding boxes are approximate [left,top,right,bottom] on the cited image at the indicated resolution.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 9,
+      "unit": "f009-R-u005",
+      "start": 25,
+      "end": 26,
+      "before": "託",
+      "after": "誑",
+      "decision": "採用",
+      "reason": "「賽會」下末字左言，右見犬旁與王的三橫，依原刻讀「誑」。",
+      "source_image_sha256": "c9611ab846e76561a424c59c7516a81e2a91f754987464c20d33da6cd9404303",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/af19854d-0661-46ed-ba1b-db248ce7660d/full/3000,/0/default.jpg",
+      "bbox_xyxy": [
+        2040,
+        1726,
+        2157,
+        1800
+      ]
+    }
+  ]
+}
